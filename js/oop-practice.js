@@ -23,6 +23,19 @@ console.log(myDog)
 
 // STEP 3
 
+class Animal {
+    constructor() {
+        
+    }
+
+    created() {
+        console.log("The animal has been created.")
+
+    }
+
+}
+
+
 // STEP 4
 
 // STEP 5
