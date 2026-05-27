@@ -1,6 +1,25 @@
 // STEP 1
+    class Cat {
+        constructor(name) {
+            this.name = name
+        }
+    }
+
+    class Dog {
+        constructor(name) {
+            this.name = name
+        }
+    }
 
 // STEP 2
+
+const myCat = new Cat("kat")
+const myDob = new Dog("Dogg")
+
+console.log(myCat)
+console.log(myDog)
+
+
 
 // STEP 3
 
