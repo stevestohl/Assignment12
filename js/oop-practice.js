@@ -121,45 +121,45 @@
 
 
 
-// STEP 8
-class Animal {
-    #type;
-    #breed;
-    #color;
-    #height;
-    #length;
+// // STEP 8
+// class Animal {
+//     #type;
+//     #breed;
+//     #color;
+//     #height;
+//     #length;
 
-    constructor(type, breed, color, height, length) {
-        this.#type = type;
-        this.#breed = breed;
-        this.#color = color;
-        this.#height = height;
-        this.#length = length;
-    }
+//     constructor(type, breed, color, height, length) {
+//         this.#type = type;
+//         this.#breed = breed;
+//         this.#color = color;
+//         this.#height = height;
+//         this.#length = length;
+//     }
 
-    // private method
-    #checkType() {
-        return this.#type === "dog" ? "dog" : "cat";
-    }
+//     // private method
+//     #checkType() {
+//         return this.#type === "dog" ? "dog" : "cat";
+//     }
 
-    // privileged method
-    speak() {
-        const animalType = this.#checkType();
-        return `The ${animalType} has made a noise!`;
-    }
-}
+//     // privileged method
+//     speak() {
+//         const animalType = this.#checkType();
+//         return `The ${animalType} has made a noise!`;
+//     }
+// }
 
-const pet2 = new Animal("dog", "Husky", "gray", "2ft", "3ft");
-console.log(pet2.speak());
+// const pet2 = new Animal("dog", "Husky", "gray", "2ft", "3ft");
+// console.log(pet2.speak());
 
-// STEP 9
-String.prototype.findWords = function(word) {
-    const regex = new RegExp(word, "gi");
-    const matches = this.match(regex);
-    const count = matches ? matches.length : 0;
+// // STEP 9
+// String.prototype.findWords = function(word) {
+//     const regex = new RegExp(word, "gi");
+//     const matches = this.match(regex);
+//     const count = matches ? matches.length : 0;
 
-    alert(`The word "${word}" was found ${count} times.`);
-};
+//     alert(`The word "${word}" was found ${count} times.`);
+// };
 
-const paragraph = "The dog chased another dog because the dog was excited.";
-paragraph.findWords("dog");
+// const paragraph = "The dog chased another dog because the dog was excited.";
+// paragraph.findWords("dog");
